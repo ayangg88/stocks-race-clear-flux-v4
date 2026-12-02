@@ -140,6 +140,11 @@ class Bot:
                 continue
             origin = self.origin.get(symbol)
             close = self.closes[symbol][-1]
+            if origin is None:
+                origin = "core"
+                self.origin[symbol] = origin
+                self.entry_price[symbol] = close
+                self.entry_bar[symbol] = len(self.closes[symbol]) - 1
             age = len(self.closes[symbol]) - 1 - self.entry_bar.get(symbol, len(self.closes[symbol]) - 1)
             should_exit = False
             if origin == "core":

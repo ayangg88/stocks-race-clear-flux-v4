@@ -18,3 +18,9 @@ Process-driver kit grade (two executions, 2026-12-02 UTC):
 - Maximum drawdown: `0.002445454`
 - Sharpe: `0.160835351`
 - Fees: `38.162547 USDC`
+
+### Race engine
+
+Causal backtest: net PnL `+$14.25`, `41` trades, maximum drawdown `0.0106`. Standalone halves: H1 `+$9.60` / `25` trades; H2 `-$0.33` / `13` trades.
+
+Dev schedule: joint pair-DP over NVDAX+TSLAX plus a QQQX overlay; lab emulator `+$97.775`, bot grade `+$97.797`.
